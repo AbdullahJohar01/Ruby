@@ -1,4 +1,4 @@
-#problem 3: Student results
+#problem 3: Student results 
 
 students = [
   { name: "Ali", score: 75 },
