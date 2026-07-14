@@ -1,4 +1,4 @@
-#problem 4: Product inventory
+#problem 4: Product inventory 
 
 products = [
   { name: "Keyboard", price: 50, quantity: 4 },
