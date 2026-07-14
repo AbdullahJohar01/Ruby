@@ -1,4 +1,4 @@
-#problem 1: Remove duplicates
+#problem 1: Remove duplicates 
 
 names = ["Ali", "Sara", "Ali", "John", "Sara"]
 
