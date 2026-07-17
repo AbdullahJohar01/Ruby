@@ -1,0 +1,5 @@
+INFO User logged in
+ERROR Payment failed
+WARNING Slow response
+ERROR Database unavailable
+ERROR Payment failed
